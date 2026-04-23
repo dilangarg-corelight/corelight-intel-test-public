@@ -1,0 +1,6 @@
+#fields	ip_two	mac_two	hostname_two	uid_two	machine_domain_two	machine_type_two	os_version_two	os_type_two	status_two	criticality_two	cid_two	desc_two	source_two
+10.0.0.1	00:11:22:33:44:01	00-11-22-33-44-01	test-host-001	aabbccdd00000000000000000000000000000000000000000000000000000001	testdomain.local	workstation	Windows 10	windows	managed	Low	ffffffffffffffffffffffffffffffff	Test Device	TestSource
+10.0.0.2	00:11:22:33:44:02	00-11-22-33-44-02	test-host-002	aabbccdd00000000000000000000000000000000000000000000000000000002	testdomain.local	server	Ubuntu 22.04	linux	managed	Medium	ffffffffffffffffffffffffffffffff	Test Device	TestSource
+10.0.0.3	00:11:22:33:44:03	00-11-22-33-44-03	test-host-003	aabbccdd00000000000000000000000000000000000000000000000000000003	-	-	-	-	unmanaged	Unassigned	ffffffffffffffffffffffffffffffff	Test Device	TestSource
+10.0.0.4	00:11:22:33:44:04	00-11-22-33-44-04	test-host-004	aabbccdd00000000000000000000000000000000000000000000000000000004	testdomain.local	workstation	Windows 11	windows	managed	High	ffffffffffffffffffffffffffffffff	Test Device	TestSource
+10.0.0.5	00:11:22:33:44:05	00-11-22-33-44-05	test-host-005	aabbccdd00000000000000000000000000000000000000000000000000000005	-	-	-	-	unmanaged	Unassigned	ffffffffffffffffffffffffffffffff	Test Device	TestSource
