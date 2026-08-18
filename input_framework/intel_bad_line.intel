@@ -1,5 +1,5 @@
 #fields	indicator	indicator_type	meta.source	meta.desc	meta.do_notice
 fm8159-good-a.example.com	Intel::DOMAIN	FM-8159-test	physical-line-2 valid 5-fields	T
 fm8159-good-b.example.com	Intel::DOMAIN	FM-8159-test	physical-line-3 valid 5-fields	T
-fm8159-bad.example.com	Intel::DOMAIN	FM-8159-test	physical-line-4 MALFORMED 6-fields	T	EXTRA
+fm8159-bad.example.comIntel::DOMAIN	FM-8159-testphysical-line-4 MALFORMED 6-fields	T
 fm8159-good-c.example.com	Intel::DOMAIN	FM-8159-test	physical-line-5 valid 5-fields	T
