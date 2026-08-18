@@ -1,5 +1,5 @@
 #fields	ip	mac	hostname	uid	machine_domain	machine_type	os_version	os_type	status	criticality	cid	desc	source
 10.0.0.1	00:11:22:33:44:01	host-l2	fm8159-good-l2	dom.local	workstation	Win10	windows	managed	Low	ffff	valid-line2	FM-8159
 10.0.0.2	00:11:22:33:44:02	host-l3	fm8159-good-l3	dom.local	server	Ubuntu22	linux	managed	Medium	ffff	valid-line3	FM-8159
-10.0.0.3	00:11:22:33:44:03	host-l4	fm8159-bad-l4	dom.local	workstation	Win11	windows	managed	High	ffff	MALFORMED-missing-source-field
+10.0.0.300:11:22:33:44:03	host-l4	fm8159-bad-l4	dom.local	workstation	Win11	windows	managed	High	ffff	MALFORMED-missing-source-field
 10.0.0.4	00:11:22:33:44:04	host-l5	fm8159-good-l5	dom.local	server	Ubuntu22	linux	managed	Low	ffff	valid-line5	FM-8159
